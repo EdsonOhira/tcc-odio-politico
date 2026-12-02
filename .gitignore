@@ -1,0 +1,20 @@
+# Dados confidenciais: nunca versionar
+data/*
+!data/README.md
+
+# Modelos e saídas
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Textos do corpus em CSV (confidencial)
+results/**/*.csv
